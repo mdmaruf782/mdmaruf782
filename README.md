@@ -20,7 +20,7 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 |---|---|---|---|
 | Software Engineer | Webheay Technologies Limited | May 2026 – Nov 2026 | Internal ERP and POS systems; AI features with RAG and AI agents via OpenRouter |
 | Co-founder & Software Quality Assurance | TheDevStation | May 2023 – Present | Software quality assurance |
-| Co-founder & Senior Software Engineer | AMCoders | Feb 2020 – Dec 2025 | Led the team at an Envato-based software company; WhatsML and AutoDM |
+| Co-founder & Senior Software Engineer | AMCoders | Feb 2020 – Dec 2025 | Led the team at an Envato-based software company |
 | Web Developer (Freelance) | Upwork | May 2019 – Present | Web development for freelance clients |
 | Web Developer | Appteaum IT | Jun 2019 – Dec 2019 | Internal software with PHP, WordPress and Shopify |
 | Technical Support Engineer | Chittagong Data Communication (ISP) | May 2018 – Dec 2018 | Technical support and networking |
@@ -59,7 +59,7 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 
 | Project | About |
 |---|---|
-| [AMCoders on CodeCanyon](https://codecanyon.net/user/amcoders/portfolio) | WhatSender, DOKANS, E-Bank, Khana, WhatsML and more |
+| [AMCoders on CodeCanyon](https://codecanyon.net/user/amcoders/portfolio) | Software products on the Envato marketplace |
 | [TheDevStation on CodeCanyon](https://codecanyon.net/user/thedevstation/portfolio) | SocialAI, Bitakon and more |
 | iSurgePay | Virtual card, crypto and currency exchange system for web, Android and iOS |
 
