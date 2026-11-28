@@ -58,6 +58,10 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 **CMS & Tools**<br>
 ![WordPress](https://img.shields.io/badge/WordPress-0969da?style=flat-square) ![Elementor](https://img.shields.io/badge/Elementor-0969da?style=flat-square) ![Shopify](https://img.shields.io/badge/Shopify-0969da?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-0969da?style=flat-square) ![cPanel](https://img.shields.io/badge/cPanel-0969da?style=flat-square) ![Plesk](https://img.shields.io/badge/Plesk-0969da?style=flat-square) ![DirectAdmin](https://img.shields.io/badge/DirectAdmin-0969da?style=flat-square) ![RunCloud](https://img.shields.io/badge/RunCloud-0969da?style=flat-square)
 
+## 📈 Contribution Activity
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mdmaruf782&theme=github-compact&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days)](https://github.com/mdmaruf782)
+
 ## 🚀 Products
 
 | Project | About |
