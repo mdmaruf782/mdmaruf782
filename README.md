@@ -11,6 +11,7 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 - 🤝 Worked with 500+ local and international clients
 - 📫 Reach me at **mdmaruf782@gmail.com**
 
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=for-the-badge)](https://www.upwork.com/freelancers/~0136169de8ffcc8ece)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/md-maruf-29a1b316a/)
 [![Email](https://img.shields.io/badge/Email-Write%20to%20me-d1242f?style=for-the-badge)](mailto:mdmaruf782@gmail.com)
 
@@ -21,7 +22,7 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 | Software Engineer | Webheay Technologies Limited | May 2026 – Nov 2026 | Internal ERP and POS systems; AI features with RAG and AI agents via OpenRouter |
 | Co-founder & Software Quality Assurance | TheDevStation | May 2023 – Present | Software quality assurance |
 | Co-founder & Senior Software Engineer | AMCoders | Feb 2020 – Dec 2025 | Led the team at an Envato-based software company |
-| Web Developer (Freelance) | Upwork | May 2019 – Present | Web development for freelance clients |
+| Web Developer (Freelance) | [Upwork](https://www.upwork.com/freelancers/~0136169de8ffcc8ece) | May 2019 – Present | Web development for freelance clients |
 | Web Developer | Appteaum IT | Jun 2019 – Dec 2019 | Internal software with PHP, WordPress and Shopify |
 | Technical Support Engineer | Chittagong Data Communication (ISP) | May 2018 – Dec 2018 | Technical support and networking |
 
@@ -60,7 +61,9 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 
 ## 📈 Contribution Activity
 
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mdmaruf782&theme=github-compact&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days)](https://github.com/mdmaruf782)
+[![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdmaruf782&theme=github_dark)](https://github.com/mdmaruf782)
+
+[![Contribution streak](https://streak-stats.demolab.com/?user=mdmaruf782&theme=github-dark-blue&hide_border=true)](https://github.com/mdmaruf782)
 
 ## 🚀 Products
 
