@@ -1,5 +1,7 @@
 # Hi, I'm Md Maruf 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=mdmaruf782&label=Profile+views&color=0e75b6&style=flat-square)
+
 ### Software Engineer · DevOps & Web Developer · Chittagong, Bangladesh
 
 I have been building web applications since 2019, mainly with Laravel and JavaScript frameworks, and I work with cloud and DevOps tooling.
