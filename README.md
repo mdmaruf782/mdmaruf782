@@ -12,6 +12,21 @@ I have been building web applications since 2019, mainly with Laravel and JavaSc
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/md-maruf-29a1b316a/)
 [![Email](https://img.shields.io/badge/Email-Write%20to%20me-d1242f?style=for-the-badge)](mailto:mdmaruf782@gmail.com)
 
+## 💼 Work Experience
+
+| Role | Company | Period | Highlights |
+|---|---|---|---|
+| Software Engineer | Webheay Technologies Limited | May 2026 – Nov 2026 | Internal ERP and POS systems; AI features with RAG and AI agents via OpenRouter |
+| Co-founder & Software Quality Assurance | TheDevStation | May 2023 – Present | Software quality assurance |
+| Co-founder & Senior Software Engineer | AMCoders | Feb 2020 – Dec 2025 | Led the team at an Envato-based software company; WhatsML and AutoDM |
+| Web Developer (Freelance) | Upwork | May 2019 – Present | Web development for freelance clients |
+| Web Developer | Appteaum IT | Jun 2019 – Dec 2019 | Internal software with PHP, WordPress and Shopify |
+| Technical Support Engineer | Chittagong Data Communication (ISP) | May 2018 – Dec 2018 | Technical support and networking |
+
+## 🎓 Education
+
+- **Diploma in Computer Technology**, Shyamoli Ideal Polytechnic Institute (BTEB), 2014 – 2018
+
 ## 🛠️ Skills
 
 **Languages**<br>
